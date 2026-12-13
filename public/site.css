@@ -86,3 +86,14 @@ blockquote{font:700 19px/1.65 var(--hand);padding:15px 18px;margin:14px 0;border
 blockquote+blockquote{background:#e2eedb}
 .ask{font:700 22px/1.6 var(--hand);margin:28px 0 0;color:var(--ink)}
 @media(max-width:760px){.example{font-size:14px;margin:3px 0 19px}main{padding-top:29px;gap:24px}.rays{left:1%}#example article{padding-bottom:26px}.ask{font-size:20px}}
+
+.downloads a.mirror{display:inline-flex;width:auto;height:auto;margin-top:8px;padding:4px 3px;color:#39678a;font-size:14px;font-weight:500;border-radius:4px;text-decoration:underline;text-decoration-color:#98afbf;text-underline-offset:4px}
+.downloads a.mirror:hover{transform:none;color:#954209}
+@media(max-width:760px){.downloads a.mirror{font-size:13px;margin-top:5px}}
+
+.downloads a.mirror,.copycode{font-size:13px;vertical-align:middle}
+.copycode{display:inline-block;color:#67563e;background:#f6edda;padding:3px 6px;border-radius:7px;margin:8px 0 0 5px;font-variant-numeric:tabular-nums}
+.copycode:hover{background:#ffebae;color:#483212}
+@media(max-width:1100px){.downloads a.mirror,.copycode{font-size:12px;padding:3px 1px}.copycode{margin-left:4px;padding:3px}}
+@media(max-width:760px){.copycode{margin-top:5px}.downloads a.mirror,.copycode{font-size:clamp(11px,3vw,13px)}}
+@media(max-width:355px){.copycode{margin-left:1px}.downloads a.mirror,.copycode{font-size:10.6px}}

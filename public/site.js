@@ -24,3 +24,18 @@ tabs.forEach((t,i)=>{t.onclick=()=>choose(i); t.onkeydown=e=>{if(['ArrowLeft','A
 const art=document.querySelector('.art');
 art.ontouchstart=e=>x=e.touches[0].clientX;
 art.ontouchend=e=>{const dx=e.changedTouches[0].clientX-x;if(Math.abs(dx)>45)choose(index-Math.sign(dx))};
+
+for(const btn of document.querySelectorAll('.copycode')){
+ const code=btn.dataset.code;
+ let timeout;
+ async function copyCode(){
+   try{
+     await navigator.clipboard.writeText(code);
+     btn.textContent='已复制 '+code;
+     clearTimeout(timeout);
+     timeout=setTimeout(()=>{btn.textContent='提取码 '+code},2000);
+   }catch{btn.textContent='提取码 '+code;}
+ }
+ btn.addEventListener('click',copyCode);
+ btn.previousElementSibling.addEventListener('click',copyCode);
+}
