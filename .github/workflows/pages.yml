@@ -1,0 +1,38 @@
+name: Publish website
+on:
+  push:
+    branches: [main]
+  workflow_dispatch:
+permissions:
+  contents: read
+  pages: write
+  id-token: write
+concurrency:
+  group: pages
+  cancel-in-progress: false
+jobs:
+  publish:
+    runs-on: ubuntu-latest
+    environment:
+      name: github-pages
+      url: ${{ steps.deployment.outputs.page_url }}
+    steps:
+      - uses: actions/checkout@v7
+        with:
+          persist-credentials: false
+      - name: Verify and package installers
+        env:
+          GH_TOKEN: ${{ github.token }}
+        run: |
+          set -euo pipefail
+          gh release download v1.3 --dir public/downloads --pattern '*.ipa' --pattern '*.apk'
+          cd public/downloads
+          sha256sum -c <<'SUM'
+          527970b51df89d8efd06d6348623b126adc91872bdaa0fa4a466eb424aa86162  Shengyuan-1.3-unsigned.ipa
+          6f08d217a41fbc700de59a55784d9031c703694cb7eeebacf0564da956c0a486  Shengyuan-Android-1.3.apk
+          SUM
+      - uses: actions/upload-pages-artifact@v5
+        with:
+          path: public
+      - id: deployment
+        uses: actions/deploy-pages@v5
