@@ -1,0 +1,103 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>声源 · 写七天日记，重新认识自己。</title>
+<meta name="description" content="声源把你的自述和日记原话放在一起，陪你看见反复出现的心事和悄悄发生的变化。下载声源 iOS 版和安卓版，观看短片《一个话很少的人》。">
+<meta name="theme-color" content="#fffaf0">
+<link rel="icon" href="assets/logo.png">
+<link rel="preload" as="font" type="font/woff2" href="assets/wenkai.woff2" crossorigin>
+<link rel="stylesheet" href="site.css">
+<script src="site.js" defer></script>
+</head>
+<body>
+<div class="wrap">
+<header>
+<div class="brand"><img src="assets/logo.png" alt="" width="48" height="48">声源</div>
+<nav aria-label="官网导航">
+<button data-open="letter">开发初衷</button>
+<button data-open="guide">安装说明</button>
+<button data-open="film" class="film"><svg viewBox="0 0 24 24" aria-hidden="true"><circle cx="12" cy="12" r="11"/><path fill="white" d="M9 7.8Q9 6.7 10 7.3L17 11.5Q17.8 12 17 12.5L10 16.7Q9 17.3 9 16.2Z"/></svg>看短片<span>00:45</span></button>
+</nav>
+</header>
+<main>
+<section class="copy">
+<div class="title">
+<svg class="rays" viewBox="0 0 61 60" fill="none" stroke="#f3973e" stroke-width="6" stroke-linecap="round" aria-hidden="true"><path d="M48 27L41 5M29 34L9 17M23 51L5 49"/></svg>
+<h1>写七天日记，<br><span>重新认识自己<svg viewBox="0 0 378 34" preserveAspectRatio="none" aria-hidden="true"><path d="M2 23Q177 -6 369 7L363 11L377 12L371 22Q178 9 8 34L12 30L0 31Z" fill="#ffcf56"/><path d="M5 20Q190 -5 362 5" stroke="#ffc23f" stroke-width="2" fill="none"/></svg></span>。</h1>
+</div>
+<p class="intro">声源把你的自述和日记原话放在一起，<br>陪你看见反复出现的心事，和悄悄发生的变化。</p>
+<button data-open="example" class="example">翻看示例解读 <svg viewBox="0 0 21 16" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M1 9Q10 7 19 8M12 2L19 8L12 14"/></svg></button>
+<div class="downloads">
+<div><a class="ios" href="downloads/Shengyuan-1.3-unsigned.ipa" download>
+<svg viewBox="0 0 24 24" aria-hidden="true"><path d="M17.1.8c.2 1.4-.4 2.8-1.3 3.9-.8 1-2.3 1.8-3.6 1.7-.1-1.4.5-2.8 1.4-3.8.8-1 2.3-1.7 3.5-1.8M20.9 8.4a5.2 5.2 0 0 0-2.6 4.5c0 3.5 3.1 4.6 3.2 4.7a13 13 0 0 1-1.6 3.2c-1 1.4-2 2.8-3.5 2.8s-2-.9-3.9-.9c-1.8 0-2.5.9-3.9.9-1.6 0-2.7-1.6-3.6-2.9C2.8 17.5 1 11.6 3.4 8.5a5.8 5.8 0 0 1 4.9-2.6c1.5 0 3 1 4 1 .9 0 2.7-1.2 4.5-1.2a5.5 5.5 0 0 1 4.1 2.7"/></svg>下载 iOS 版</a>
+<small>未签名 IPA，需自行签名</small></div>
+<div><a class="android" href="downloads/Shengyuan-Android-1.3.apk" download>
+<svg viewBox="0 0 28 28" aria-hidden="true"><path d="M1 21A13 13 0 0 1 27 21Z"/><path d="M8.5 10L5.2 4.3M19.5 10L22.8 4.3" stroke="currentColor" stroke-width="1.6" stroke-linecap="round"/><circle cx="8.3" cy="15.3" r="1.35" fill="#ffda6a"/><circle cx="19.7" cy="15.3" r="1.35" fill="#ffda6a"/></svg>下载安卓版</a>
+<small>已签名 APK，Android 8.0+</small></div>
+</div>
+</section>
+<section class="preview" aria-label="应用实景预览">
+<div class="art">
+<div class="base"></div><div class="grid"></div>
+<div class="tape"></div>
+<img class="sun" src="assets/sun.png" alt="">
+<img class="plane" src="assets/plane.png" alt="">
+<div class="phone">
+<img id="screen" src="assets/home.webp" alt="我的日记，按日期翻阅记录" width="786" height="1704">
+</div>
+<svg class="trail" viewBox="0 0 202 64" fill="none" aria-hidden="true"><path d="M195 12C119 88 22 48 48 27C68 10 83 50 5 51" stroke="#719bbf" stroke-linecap="round" stroke-width="3" stroke-dasharray="7 9"/></svg>
+<img class="goose" id="buddy" src="assets/goose.png" alt="系着蓝领巾的小鹅">
+<img class="cherry" src="assets/cherry.png" alt="">
+</div>
+<div class="tabs" role="group" aria-label="切换界面">
+<button aria-pressed="true" data-scene="0">日记</button>
+<button aria-pressed="false" data-scene="1">专注写</button>
+<button aria-pressed="false" data-scene="2">解读</button>
+</div>
+</section>
+</main>
+<footer><span>© 2026 声源<span class="ver">v1.3</span></span><button data-open="letter">陈三木（永康）</button></footer>
+</div>
+<dialog id="example" aria-labelledby="question">
+<button aria-label="关闭" class="close">×</button>
+<article><img src="assets/readgoose.png" width="96" alt="">
+<div class="kicker">示例解读</div>
+<h2 id="question">等别人先开口</h2>
+<p>你说自己慢热。这一周，你很早就想好了要约谁，连去哪家店都挑好了。让你停下来的，或许是发出邀请后等回音的那几分钟。</p>
+<blockquote>我说自己喜欢一个人吃饭。</blockquote>
+<blockquote>今天没等他们来问，我先发了消息。</blockquote>
+<p class="ask">你更享受独处，还是更怕邀请落空？</p>
+</article>
+</dialog>
+<dialog id="letter" aria-labelledby="why">
+<button aria-label="关闭" class="close">×</button>
+<article><img src="assets/write.png" width="104" alt=""><h2 id="why">为什么做《声源》</h2>
+<p>做《声源》这个项目，最初是因为我越来越明显地感受到，现在的我们很容易被各种碎片化的东西切开，也太习惯用现成的标签来定义自己了。</p>
+<p>在日常的社交、算法和快节奏的对话里，一个原本复杂、矛盾、有很多面的立体的人，往往会被外部世界压缩成几个简单的符号，或者一两句情绪化的碎片。有心事的时候，发在公开平台上总觉得无法完整表达，反而容易被误解；找朋友倾诉，又怕给别人添麻烦，或者一时半会儿很难把那些缠绕在一起的念头理清楚。</p>
+<p>更有意思的是，很多时候连我们自己也会主动给自己贴标签。面对困惑和内耗时，我们习惯快速去搜索、去对号入座——“我是不是某一种 MBTI 人格？”“我是不是某种依恋类型，比如焦虑型依恋或者回避型依恋？”“我是不是天生就容易内耗？”这些概念一开始确实能带来一点解释的安慰，但久而久之，它们也把我们原本鲜活、流动、正在经历具体生活的人，压缩成了一个扁平、单一的结论。仿佛贴上这些词之后，我们就停止了真正去看见自己为什么难过、为什么犹豫。</p>
+<p>后来我也试着用普通的 AI 聊天工具来梳理情绪，但用下来总觉得差点意思。大多数对话更像是一次性的问答，今天聊完，明天再打开时，前后之间的脉络就断了；而且很多 AI 同样习惯快速给出总结和标准答案，把复杂的个人处境简化成几条通用的建议，反而让人觉得不够贴近真实的自己。</p>
+<p>我就一直在想，能不能做一个不一样的东西——它不急着给人下定义、贴标签，也不急着替人做决定，而是把时间拉长一点，陪着人连续记录几天。顺着你这几天的变化和上下文，提出一些温和、有针对性的追问，让那些被标签掩盖的细节重新浮现出来，让看似零散的片段连成一条线，帮你自己把那个复杂、多元、立体的自己看清楚。</p>
+<p>《声源》就是从这个想法出发做出来的。我希望无论你是谁、正处在怎样的状态里，都能在这里有一个安静、不被打扰的角落，不用迎合任何外部的眼光，也不用急着把自己塞进任何一个现成的框子里。很多时候，答案其实一直都在我们自己心里，只是需要一点时间、一点安静，还有合适的提问，把它慢慢听清楚。</p>
+<p class="sign">陈三木（永康）</p></article>
+</dialog>
+<dialog id="guide" aria-labelledby="install">
+<button aria-label="关闭" class="close">×</button>
+<article><h2 id="install">安装说明</h2>
+<h3>iOS 26.0 及以上 · IPA · 73.7 MB</h3>
+<p>iOS 1.3 版提供未签名的 IPA 文件。下载后需要先用有效的 Apple 开发签名和匹配的描述文件重新签名，才能装到对应的 iPhone 上。点开下载的文件无法直接安装。</p>
+<h3>Android 8.0 及以上 · APK · 88.1 MB</h3>
+<p>安卓版 1.3 已签名。在手机的下载列表中打开 APK，按系统提示完成安装。</p>
+<h3>关于解读</h3>
+<p>写日记无需配置模型。生成解读前，需要设置模型接口和密钥。请先查看发送内容、接收方和费用提示，再决定是否发送。</p>
+<details><summary>查看安装包 SHA-256 校验值</summary>
+<p>iOS</p><code>527970b51df89d8efd06d6348623b126adc91872bdaa0fa4a466eb424aa86162</code>
+<p>Android</p><code>6f08d217a41fbc700de59a55784d9031c703694cb7eeebacf0564da956c0a486</code>
+</details></article>
+</dialog>
+<dialog id="film" aria-label="声源宣传短片《一个话很少的人》"><button aria-label="关闭" class="close">×</button>
+<video controls playsinline preload="none" poster="assets/poster.webp" src="assets/film.mp4" aria-label="一个话很少的人，45 秒，无旁白"></video>
+</dialog>
+</body></html>
+
